@@ -1,0 +1,15 @@
+{
+  "name": "daylog",
+  "owner": {
+    "name": "Ender Ahmet Yurt",
+    "url": "https://github.com/enderahmetyurt"
+  },
+  "description": "End-of-day report for Claude Code: what you did today across every session and project.",
+  "plugins": [
+    {
+      "name": "daylog",
+      "source": "./",
+      "description": "End-of-day report: what you did today across every Claude Code session and project."
+    }
+  ]
+}

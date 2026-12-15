@@ -1,0 +1,10 @@
+{
+  "name": "daylog",
+  "version": "0.1.0",
+  "description": "End-of-day report for Claude Code: lists what you did today across every session and project (prompts, outcomes, files, commits, PRs, open items). Reads local transcripts only.",
+  "author": { "name": "Ender Ahmet Yurt", "url": "https://github.com/enderahmetyurt" },
+  "homepage": "https://github.com/enderahmetyurt/daylog",
+  "repository": "https://github.com/enderahmetyurt/daylog",
+  "license": "MIT",
+  "keywords": ["daily-report", "standup", "productivity", "summary", "end-of-day", "worklog"]
+}
